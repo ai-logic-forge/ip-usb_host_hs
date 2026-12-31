@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: GPL-2.0
+config USB_SBM_HCD
+	tristate "SBM USB 2.0 high speed host controller"
+	depends on USB && HAS_IOMEM && HAS_DMA && OF
+	help
+	  Host controller with one high speed root port, a ULPI PHY and
+	  hardware transfer channels. Full and low speed devices are not
+	  supported, on the root port or behind a hub.
+
+	  The module is called sbm-usb2.
